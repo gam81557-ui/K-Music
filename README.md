@@ -44,22 +44,14 @@ $ mission
   <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,git,github,vscode&theme=dark"/>
 </p>
 
-## 📊 GITHUB STATS
+<h2 align="center">📊 GITHUB STATS</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gam81557-ui&show_icons=true&theme=chartreuse-dark&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41" width="95%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=gam81557-ui&show_icons=true&theme=dark&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41&hide_border=true" width="95%" />
 </p>
 
-## 🟩 CONTRIBUTION GRAPH
+<h2 align="center">🔥 CONTRIBUTION STREAK</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gam81557-ui&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF41&center=true&width=450&lines=SYSTEM+SHUTDOWN...;SEE+YOU+IN+THE+MATRIX."/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer"/>
+  <img src="https://streak-stats.demolab.com?user=gam81557-ui&theme=dark&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&hide_border=true" width="95%" />
 </p>
